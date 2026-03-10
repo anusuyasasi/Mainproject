@@ -1,0 +1,45 @@
+.supercoin-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.balance {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.supercoin-cards, .offers-section {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.coin-card, .offer-card {
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+}
+
+.not-enough {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.info-section h2 {
+  margin-top: 30px;
+  color: #ff6600;
+}
+
+.info-section h3 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.info-section ul, .info-section ol {
+  margin-left: 20px;
+}

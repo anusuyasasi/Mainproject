@@ -1,0 +1,31 @@
+.plus-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.plus-container h1 {
+  font-size: 2rem;
+  color: #ff6600;
+  margin-bottom: 20px;
+}
+
+.plus-container h2 {
+  font-size: 1.5rem;
+  margin-top: 30px;
+  color: #333;
+}
+
+.plus-container p {
+  margin-bottom: 15px;
+}
+
+.plus-container ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.plus-container li {
+  margin-bottom: 10px;
+}
